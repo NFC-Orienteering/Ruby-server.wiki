@@ -1,0 +1,38 @@
+# Installing server when using Windows (via VirtualBox)
+
+# First steps, downloading
+
+1. Download VirtualBox from [https://www.virtualbox.org/wiki/Downloads](https://www.virtualbox.org/wiki/Downloads)
+2. Download Ubuntu image (32-bit) from [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
+
+# Installing
+1. Install VirtualBox
+2. Install Ubuntu inside VirtualBox using this guide: [http://www.psychocats.net/ubuntu/virtualbox](http://www.psychocats.net/ubuntu/virtualbox)
+
+# Boot to Ubuntu
+
+1. To make VB use nice, you need to install some Guest additions, open Terminal in Ubuntu and
+do `sudo apt-get install virtualbox-guest-dkms virtualbox-guest-utils virtualbox-guest-x11`
+to install guest packages.
+2. After install, reboot the virtual machine
+3. Now the screen size should be better :) You can use some resizing from View -options.
+
+# Install PostgreSQL
+1. `sudo apt-get install postgresql postgresql-contrib`
+2. Install graphical tool for PostgreSQL: `sudo apt-get install pgadmin3`
+3. Set password for PostgreSQL user
+3.1 `sudo -u postgres psql postgres`
+3.2 Then a postgres prompt opens. Type `\password postgres` and then insert a new password. A kind of password that you will remember for ever! ;)
+3.3 Exit postgres prompt by entering `\q`
+
+# Install Ruby 2.1.3
+.. using this guide: [http://ryanbigg.com/2014/10/ubuntu-ruby-ruby-install-chruby-and-you/](http://ryanbigg.com/2014/10/ubuntu-ruby-ruby-install-chruby-and-you/)
+Install the package mentioned in Postgre chapter
+
+.. to be continued..
+
+
+
+
+
+
