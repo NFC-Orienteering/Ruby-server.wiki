@@ -29,7 +29,8 @@ to install guest packages.
 .. using this guide: [http://ryanbigg.com/2014/10/ubuntu-ruby-ruby-install-chruby-and-you/](http://ryanbigg.com/2014/10/ubuntu-ruby-ruby-install-chruby-and-you/)
 Install the package mentioned in Postgre chapter
 
-.. to be continued..
+# Install Git
+`sudo apt-get install git-core`
 
 
 
