@@ -21,8 +21,11 @@ to install guest packages.
 1. `sudo apt-get install postgresql postgresql-contrib`
 2. Install graphical tool for PostgreSQL: `sudo apt-get install pgadmin3`
 3. Set password for PostgreSQL user
+
 3.1 `sudo -u postgres psql postgres`
+
 3.2 Then a postgres prompt opens. Type `\password postgres` and then insert a new password. A kind of password that you will remember for ever! ;)
+
 3.3 Exit postgres prompt by entering `\q`
 
 # Install Ruby 2.1.3
