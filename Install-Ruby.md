@@ -53,9 +53,14 @@ When I first tried to run the server I got error from ExecJS saying I don't have
 ## Configs
 Next step is to setup configs for secrets and database.
 
-1. Copy _config/secrets.example.yml_ to _config/secrets.yml_. This should be enough for initial use.
+1. Copy _config/secrets.example.yml_ to _config/secrets.yml_. Edit data as you like, set at least username and own password.
 
 2. Copy _config/database.example.yml_ to _config/database.yml_. Here you need to input **username** which is located in common: section, and you need to input postgres **password** for each environment. If you followed steps in Install PostgreSQL chapter, username is _postgres_ and password is the one you set when installed Postgres.
+
+## Set user to PostgreSQL
+Open ruby console with `rails c`.
+
+Then input `CreateAdminService.new.call`. This will create user based on _secret.yml_ file you edited in previous step.
 
 ## Start server
 `rails s` and then open your browser and surf to [localhost:3000](http://localhost:3000)
