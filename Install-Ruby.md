@@ -58,7 +58,7 @@ Next step is to setup configs for secrets and database.
 2. Copy _config/database.example.yml_ to _config/database.yml_. Here you need to input **username** which is located in common: section, and you need to input postgres **password** for each environment. If you followed steps in Install PostgreSQL chapter, username is _postgres_ and password is the one you set when installed Postgres.
 
 ## Start server
-_rails s_ and then open your browser and surf to [localhost:3000](http://localhost:3000)
+`rails s` and then open your browser and surf to [localhost:3000](http://localhost:3000)
 
 Hopefully it runs... :)
 
