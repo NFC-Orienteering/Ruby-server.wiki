@@ -62,6 +62,8 @@ Open ruby console with `rails c`.
 
 Then input `CreateAdminService.new.call`. This will create user based on _secret.yml_ file you edited in previous step.
 
+Exit Ruby console with `exit`.
+
 ## Start server
 `rails s` and then open your browser and surf to [localhost:3000](http://localhost:3000)
 
