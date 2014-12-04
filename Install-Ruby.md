@@ -35,6 +35,20 @@ Install the package mentioned in Postgre chapter
 # Install Git
 `sudo apt-get install git-core`
 
+# Clone repo
+Go to folder where you want to put your coding stuff (like "/code").
+
+`git clone git@github.com:NFC-Orienteering/orienteering_app.git` (if you have SSH configured, if not check [Github SSH page](https://help.github.com/articles/generating-ssh-keys/)
+
+or just clone via https `git clone https://github.com/NFC-Orienteering/orienteering_app.git`
+
+# Working with Ruby on Rails
+
+`cd orienteering_app`
+
+Run command `bundle` and Ruby will download needed gem dependencies.
+
+
 
 
 
