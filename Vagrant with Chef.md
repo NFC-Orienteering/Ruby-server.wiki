@@ -1,4 +1,5 @@
-I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritating task of installing Ruby to Windows.
+I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritating task of installing Ruby to Windows. It's now only couple of steps away to have your development environment running!
+
 
 # Steps
 
@@ -10,12 +11,19 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
 4. Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
 
-5. `vagrant up` and (hopefully) you're running the Rails web server! If you don't see this: `==> default: Starting rails server...
+5. `vagrant up`.
+
+    Yeah, it might take **a while**. For me with Core i5 and 3G mobile network it took about 20-30mins. Check Facebook in mean time :) 
+
+    After that (hopefully) you're running the Rails web server! If you don't see this: 
+
+    `==> default: Starting rails server...
 ==> default: [2014-12-21 19:45:58] INFO  WEBrick 1.3.1
 ==> default: [2014-12-21 19:45:58] INFO  ruby 2.1.3 (2014-09-19) [x86_64-linux]
 ==> default: [2014-12-21 19:45:58] INFO  WEBrick::HTTPServer#start: pid=2584 por
 t=3000`
-then try `vagrant ssh` and `cd /vagrant` and `rails server` which should start the server.
+
+    then try `vagrant ssh` and `cd /vagrant` and `rails server` which should start the server.
 
 6. Go to http://localhost:3000 with your browser :) You can edit the source files normally in Windows, they are automatically synced with virtual machine by Vagrant.
 
