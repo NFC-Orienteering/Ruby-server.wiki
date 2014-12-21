@@ -3,7 +3,7 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
 # Steps
 
-1. Clone `orienteering_app` repository to your computer.  **Vagrantfile** is available in Git repo, it's used to configure the virtual machine. 
+1. Clone `orienteering_app` repository to your computer.  **[Vagrantfile](https://github.com/NFC-Orienteering/orienteering_app/blob/master/Vagrantfile)** is available in Git repo, it's used to configure the virtual machine. 
 
 2. Install [Vagrant](https://www.vagrantup.com/). 
 
