@@ -41,6 +41,15 @@ t=3000`
 
 With [Vagrant](https://www.vagrantup.com/) it's ridiculously easy to share development environment for example with a team having different OSes. You just need to install Vagrant locally, and then include **Vagrant** file in your repository. Type `vagrant up` in folder and you have a virtual machine running. With provisioning it's easy to create scripts which will automatically setup the environment ready from scratch. 
 
+## Commands
+`vagrant up` starts up the VM
+
+`vagrant reload --provision` will reload VM and run provision scripts again
+
+`vagrant halt` will shutdown the VM
+
+`vagrant destroy` will destroy the whole VM. `vagrant up` after this command will take time when it's downloading stuff again.
+
 # About Chef & Librarian
 
 [Librarian-chef](https://github.com/applicationsonline/librarian-chef) is used to do Chef provisioning in Vagrant. 
