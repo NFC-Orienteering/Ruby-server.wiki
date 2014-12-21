@@ -27,7 +27,7 @@ t=3000`
 
     If you don't see it, then `vagrant ssh` and `cd /vagrant` and `rails server` which should start the server.
 
-6. Go to http://localhost:3000 with your browser :) You can edit the source files normally in Windows, they are automatically synced with virtual machine by Vagrant.
+6. Go to [http://localhost:3000](http://localhost:3000) with your browser :) You can edit the source files normally in Windows, they are automatically synced with virtual machine by Vagrant.
 
 7. You can connect to the virtual machine itself with `vagrant ssh`, `cd /vagrant` to the folder where Rails files are found.
 
