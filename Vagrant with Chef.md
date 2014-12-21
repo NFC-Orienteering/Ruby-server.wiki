@@ -46,6 +46,7 @@ t=3000`
 Librarian is a kind of package manager for Chef cookbooks. A **Cheffile** is used to define what cookbooks are used. Librarian will download them to /cookbooks -folder. In **Vagrantfile** we use [Chef solo](https://docs.vagrantup.com/v2/provisioning/chef_solo.html) to deploy cookbooks inside our Vagrant VirtualMachine. For example PostgreSQL server is installed easily with Chef.
 
 `config.vm.provision "chef_solo" do |chef|
+
     chef.cookbooks_path = ["cookbooks", "site-cookbooks"]
     
     chef.add_recipe "apt"
