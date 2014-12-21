@@ -11,6 +11,9 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 4. Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
 
 5. `vagrant up` and (hopefully) you're running the Rails web server!
+-> **NOTE** when I tried this from clean, I got some error "_undefined method rbenv_rehash_". There is issue open [here](https://github.com/fnichol/chef-rbenv/issues/98). It's somehome related to installing Ruby bundler or something... **BUT** no worries, after the error just type
+
+ `vagrant reload --provision` and it should work...
 
 6. localhost:3000 to your browser :) You can edit the files normally in Windows, they are automatically synced to virtual machine by Vagrant.
 
