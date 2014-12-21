@@ -14,7 +14,7 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
 6. localhost:3000 to your browser :) You can edit the files normally in Windows, they are automatically synced to virtual machine by Vagrant.
 
-7. You can enter the virtual machine itself with `vagrant ssh`
+7. You can connect to the virtual machine itself with `vagrant ssh`
 
 # About Chef & Librarian
 
