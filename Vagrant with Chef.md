@@ -47,7 +47,7 @@ Librarian is a kind of package manager for Chef cookbooks. A **Cheffile** is use
 
 `config.vm.provision "chef_solo" do |chef|
     chef.cookbooks_path = ["cookbooks", "site-cookbooks"]
-
+    
     chef.add_recipe "apt"
     chef.add_recipe "openssl"
     chef.add_recipe "postgresql"
@@ -56,8 +56,8 @@ Librarian is a kind of package manager for Chef cookbooks. A **Cheffile** is use
     chef.add_recipe "rbenv::vagrant"
     chef.add_recipe "postgresql::server"
     chef.add_recipe "postgresql::client"
-.
-.
-.`
+    .
+    .
+    .`
 
 We can use Chef for controlled deployment of the application to production server(s).
