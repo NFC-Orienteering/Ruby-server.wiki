@@ -10,13 +10,16 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
 4. Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
 
-5. `vagrant up` and (hopefully) you're running the Rails web server!
--> **NOTE** when I tried this from clean, I got some error "_undefined method rbenv_rehash_". There is issue open [here](https://github.com/fnichol/chef-rbenv/issues/98). It's somehome related to installing Ruby bundler or something... **BUT** no worries, after the error just type
- `vagrant reload --provision` and it should work...
+5. `vagrant up` and (hopefully) you're running the Rails web server! If you don't see this: `==> default: Starting rails server...
+==> default: [2014-12-21 19:45:58] INFO  WEBrick 1.3.1
+==> default: [2014-12-21 19:45:58] INFO  ruby 2.1.3 (2014-09-19) [x86_64-linux]
+==> default: [2014-12-21 19:45:58] INFO  WEBrick::HTTPServer#start: pid=2584 por
+t=3000`
+then try `vagrant ssh` and `cd /vagrant` and `rails server` which should start the server.
 
-6. localhost:3000 to your browser :) You can edit the files normally in Windows, they are automatically synced to virtual machine by Vagrant.
+6. Go to http://localhost:3000 with your browser :) You can edit the source files normally in Windows, they are automatically synced with virtual machine by Vagrant.
 
-7. You can connect to the virtual machine itself with `vagrant ssh`
+7. You can connect to the virtual machine itself with `vagrant ssh`, `cd /vagrant` to the folder where Rails files are found.
 
 # About Chef & Librarian
 
