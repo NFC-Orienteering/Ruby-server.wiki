@@ -15,13 +15,13 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
     Yeah, it might take **a while**. For me with Core i5 and 3G mobile network it took about 20-30mins. Check Facebook in mean time :) 
 
-   Next time it shouldn't take more than 1 minute, because first time it will download
+   Next time it shouldn't take more than 1-2 minutes, because first time it will download
 
     + Ubuntu image
     + Chef, Ruby, Postgres, NodeJS etc... 
     + It will download and install all the Gems of the project.
 
-    After that (hopefully) you're running the Rails web server! 
+5. After that (hopefully) you're running the Rails web server! 
 
     You should see this WEBrick stuff when server is running: 
 
