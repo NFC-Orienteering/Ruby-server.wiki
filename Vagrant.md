@@ -4,7 +4,31 @@ Clone `orienteering_app` repository to your computer.
 
 **Vagrantfile** is available in Git repo. You just need to install Vagrant from their homepage and make sure that ssh client is available in PATH (easiest way is to include Git binary folder to the PATH, mine was `C:\Program Files (x86)\Git\bin`)
 
-Install **[librarian-chef](https://github.com/emyl/vagrant-librarian-chef-nochef)** to vagrant as plugin. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
+Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
 
+Then just `vagrant up` and (hopefully) you're running the Rails web server, localhost:3000 to your browser :)
 
-Then just `vagrant up` and (hopefully) you're running the Rails web server (NOTE THIS IS NOT READY YET, I WILL TRY TO CONFIGURE IT DURING CHRISTMAS HOLIDAYS).
+# About Chef & Librarian
+
+[Librarian-chef](https://github.com/applicationsonline/librarian-chef) is used to do Chef provisioning in Vagrant. 
+
+[Chef](https://www.chef.io/chef/) is a configuration management tool, with which you can do "infrastructure as code". You can define 'cookbooks' to automate installation of servers and needed software.
+
+Librarian is a kind of package manager for Chef cookbooks. A **Cheffile** is used to define what cookbooks are used. Librarian will download them to /cookbooks -folder. In **Vagrantfile** we use [Chef solo](https://docs.vagrantup.com/v2/provisioning/chef_solo.html) to deploy cookbooks inside our Vagrant VirtualMachine. For example PostgreSQL server is installed easily with Chef.
+
+`config.vm.provision "chef_solo" do |chef|
+    chef.cookbooks_path = ["cookbooks", "site-cookbooks"]
+
+    chef.add_recipe "apt"
+    chef.add_recipe "openssl"
+    chef.add_recipe "postgresql"
+    chef.add_recipe "ruby_build"
+    chef.add_recipe "rbenv::user"
+    chef.add_recipe "rbenv::vagrant"
+    chef.add_recipe "postgresql::server"
+    chef.add_recipe "postgresql::client"
+.
+.
+.`
+
+We can use Chef for controlled deployment of the application to production server(s).
