@@ -1,12 +1,20 @@
 I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritating task of installing Ruby to Windows.
 
-Clone `orienteering_app` repository to your computer.
+# Steps
 
-**Vagrantfile** is available in Git repo. You just need to install Vagrant from their homepage and make sure that ssh client is available in PATH (easiest way is to include Git binary folder to the PATH, mine was `C:\Program Files (x86)\Git\bin`)
+1. Clone `orienteering_app` repository to your computer.  **Vagrantfile** is available in Git repo, it's used to configure the virtual machine. 
 
-Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
+2. Install [Vagrant](https://www.vagrantup.com/). 
 
-Then just `vagrant up` and (hopefully) you're running the Rails web server, localhost:3000 to your browser :)
+3. Make sure SSH client is available in your PATH. Easiest way is to include Git binary folder to the PATH, mine was `C:\Program Files (x86)\Git\bin`. You can test if it's working with `ssh -v` , it should print version details...
+
+4. Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
+
+5. `vagrant up` and (hopefully) you're running the Rails web server!
+
+6. localhost:3000 to your browser :) You can edit the files normally in Windows, they are automatically synced to virtual machine by Vagrant.
+
+7. You can enter the virtual machine itself with `vagrant ssh`
 
 # About Chef & Librarian
 
