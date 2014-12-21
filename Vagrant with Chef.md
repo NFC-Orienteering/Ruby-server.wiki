@@ -37,6 +37,10 @@ t=3000`
 
 7. You can connect to the virtual machine itself with `vagrant ssh`, `cd /vagrant` to the folder where Rails files are found.
 
+# About Vagrant
+
+With [Vagrant](https://www.vagrantup.com/) it's ridiculously easy to share development environment for example with a team having different OSes. You just need to install Vagrant locally, and then include **Vagrant** file in your repository. Type `vagrant up` in folder and you have a virtual machine running. With provisioning it's easy to create scripts which will automatically setup the environment ready from scratch. 
+
 # About Chef & Librarian
 
 [Librarian-chef](https://github.com/applicationsonline/librarian-chef) is used to do Chef provisioning in Vagrant. 
