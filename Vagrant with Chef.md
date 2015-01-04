@@ -85,11 +85,11 @@ Yeah, this happens. If you did `vagrant up` before installed the librarian-chef 
 
 When Vagrant was running the _start_ruby.sh_ script I encountered a strange error, which was 
 
-`' is not installed: version `2.1.3`. 
+`' is not installed: version 2.1.3`. 
 
 It took me almost 3 hours before I finally understood what was the problem. When you install Git for Windows, Git is by default configured to **convert all line endings to Windows CRLF**. So when you `git pull` it converts all Unix LF line endings to CRLF. This is problematic when running unix scripts, for example in Vagrant's Virtual Machine.
 
-The error message was `' is not installed: version `2.1.3`.  because the virtual machine uses [rbenv](https://github.com/sstephenson/rbenv) to manage Ruby installs. In our repository there is _.ruby-version_ file which tells what version of Ruby to use in this project. So when rbenv tried to read the version number from the file, it got mixed up because _.ruby-version_ file had CRLF line endings, not LF like Unix files should have. Thus the error message `' is not installed: version `2.1.3`...
+The error message was `' is not installed: version 2.1.3`.  because the virtual machine uses [rbenv](https://github.com/sstephenson/rbenv) to manage Ruby installs. In our repository there is _.ruby-version_ file which tells what version of Ruby to use in this project. So when rbenv tried to read the version number from the file, it got mixed up because _.ruby-version_ file had CRLF line endings, not LF like Unix files should have. Thus the error message `' is not installed: version 2.1.3`...
 
 ** How to fix?** Modify git config and set option autocrlf to false. How to [here](https://help.github.com/articles/dealing-with-line-endings/) . 
 TL;DR:
