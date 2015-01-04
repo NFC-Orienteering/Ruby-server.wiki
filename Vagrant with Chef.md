@@ -75,3 +75,27 @@ Librarian is a kind of package manager for Chef cookbooks. A **Cheffile** is use
     .
 
 We can use Chef for controlled deployment of the application to production server(s).
+
+# Possible troubles
+
+## Forgot to install _librarian-chef plugin_ for Vagrant before running `vagrant up`
+Yeah, this happens. If you did `vagrant up` before installed the librarian-chef plugin, do `vagrant destroy` to shutdown the virtual machine, then `vagrant plugin install vagrant-librarian-chef-nochef` to install the plugin and after that do `vagrant up` again.
+
+## Check line endings of _.ruby-version_ file
+
+When Vagrant was running the _start_ruby.sh_ script I encountered a strange error, which was 
+
+`' is not installed: version `2.1.3`. 
+
+It took me almost 3 hours before I finally understood what was the problem. When you install Git for Windows, Git is by default configured to **convert all line endings to Windows CRLF**. So when you `git pull` it converts all Unix LF line endings to CRLF. This is problematic when running unix scripts, for example in Vagrant's Virtual Machine.
+
+The error message was `' is not installed: version `2.1.3`.  because the virtual machine uses [rbenv](https://github.com/sstephenson/rbenv) to manage Ruby installs. In our repository there is _.ruby-version_ file which tells what version of Ruby to use in this project. So when rbenv tried to read the version number from the file, it got mixed up because _.ruby-version_ file had CRLF line endings, not LF like Unix files should have. Thus the error message `' is not installed: version `2.1.3`...
+
+** How to fix?** Modify git config and set option autocrlf to false. How to [here](https://help.github.com/articles/dealing-with-line-endings/) . 
+TL;DR:
+
+`git config --global core.autocrlf false` then [refresh repository](https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings).
+
+
+
+
