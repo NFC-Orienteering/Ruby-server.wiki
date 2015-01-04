@@ -91,7 +91,7 @@ It took me almost 3 hours before I finally understood what was the problem. When
 
 The error message was `' is not installed: version 2.1.3`.  because the virtual machine uses [rbenv](https://github.com/sstephenson/rbenv) to manage Ruby installs. In our repository there is _.ruby-version_ file which tells what version of Ruby to use in this project. So when rbenv tried to read the version number from the file, it got mixed up because _.ruby-version_ file had CRLF line endings, not LF like Unix files should have. Thus the error message `' is not installed: version 2.1.3`...
 
-** How to fix? ** Modify git config and set option autocrlf to false. How to [here](https://help.github.com/articles/dealing-with-line-endings/) . 
+**How to fix?** Modify git config and set option autocrlf to false. How to [here](https://help.github.com/articles/dealing-with-line-endings/) . 
 TL;DR:
 
 `git config --global core.autocrlf false` then [refresh repository](https://help.github.com/articles/dealing-with-line-endings/#refreshing-a-repository-after-changing-line-endings).
