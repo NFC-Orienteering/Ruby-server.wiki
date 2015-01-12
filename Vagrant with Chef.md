@@ -21,15 +21,16 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
     + Chef, Ruby, Postgres, NodeJS etc... 
     + It will download and install all the Gems of the project.
 
-5. After that (hopefully) you're running the Rails web server! 
+5. When it's finished do `vagrant ssh` and you will log into the virtual machine.
 
-    You should see this WEBrick stuff when server is running: 
+`cd /vagrant` to change directory to the application root, run `rails server` and the server should start! (use `rails server -d` if you want to run the server in background).
+
+You should see this WEBrick stuff when server is running: 
 
     `==> default: Starting rails server...
-==> default: [2014-12-21 19:45:58] INFO  WEBrick 1.3.1
-==> default: [2014-12-21 19:45:58] INFO  ruby 2.1.3 (2014-09-19) [x86_64-linux]
-==> default: [2014-12-21 19:45:58] INFO  WEBrick::HTTPServer#start: pid=2584 por
-t=3000`
+     ==> default: [2014-12-21 19:45:58] INFO  WEBrick 1.3.1
+     ==> default: [2014-12-21 19:45:58] INFO  ruby 2.1.3 (2014-09-19) [x86_64-linux]
+     ==> default: [2014-12-21 19:45:58] INFO  WEBrick::HTTPServer#start: pid=2584 port=3000`
 
     If you don't see it and see something like `unknown command: rails`, then `vagrant ssh` to login to VM. Then `cd /vagrant` and `rails server` which should start the server.
 
