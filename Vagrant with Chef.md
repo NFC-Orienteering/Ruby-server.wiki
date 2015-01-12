@@ -32,8 +32,6 @@ You should see this WEBrick stuff when server is running:
      ==> default: [2014-12-21 19:45:58] INFO  ruby 2.1.3 (2014-09-19) [x86_64-linux]
      ==> default: [2014-12-21 19:45:58] INFO  WEBrick::HTTPServer#start: pid=2584 port=3000`
 
-    If you don't see it and see something like `unknown command: rails`, then `vagrant ssh` to login to VM. Then `cd /vagrant` and `rails server` which should start the server.
-
 6. Go to [http://localhost:3000](http://localhost:3000) with your browser :) You can edit the source files normally in Windows, they are automatically synced with virtual machine by Vagrant.
 
 7. You can connect to the virtual machine itself with `vagrant ssh`, `cd /vagrant` to the folder where Rails files are found.
