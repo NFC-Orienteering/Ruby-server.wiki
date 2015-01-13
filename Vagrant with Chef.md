@@ -1,7 +1,11 @@
 I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritating task of installing Ruby to Windows. It's now only couple of steps away to have your development environment running!
 
 
+
 # Steps
+
+0. Install VirtualBox [https://www.virtualbox.org/](https://www.virtualbox.org/)
+
 
 1. Clone `orienteering_app` repository to your computer.  **[Vagrantfile](https://github.com/NFC-Orienteering/orienteering_app/blob/master/Vagrantfile)** is available in Git repo, it's used to configure the virtual machine. 
 
