@@ -15,6 +15,8 @@ I have looked at [Vagrant](https://www.vagrantup.com/) to help with the irritati
 
 4. Install **[librarian-chef vagrant plugin](https://github.com/emyl/vagrant-librarian-chef-nochef)**. Command: `vagrant plugin install vagrant-librarian-chef-nochef`
 
+6. Go to project folder, run `vagrant init ubuntu/trusty64` to init virtual machine for VirtualBox.
+
 5. `vagrant up`.
 
     Yeah, it might take **a while**. For me with Core i5 and 3G mobile network it took about 20-30mins. Check Facebook in mean time :) 
